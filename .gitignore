@@ -7,8 +7,7 @@ temp_interactive_push.bat
 /node_modules
 /build
 /coverage
-.env
-.env.*
 /.vercel
 /public/profile.json
 /public/blogs.json
+config.bat
